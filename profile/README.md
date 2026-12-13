@@ -23,7 +23,7 @@ A website, a management panel, video lessons and live classes, at one address an
 |---|---|
 | 🏫 **Run the institute** | units and classrooms, admissions, people, schedules, attendance, documents and certificates |
 | 🎥 **Teach online** | video lessons with watch reports, and live classes with breakout groups, polls and recordings you can replay |
-| 🔐 **Stay in control** | roles and permissions down to each unit, sign-in by SMS code, audit log, daily backups |
+| 🔐 **Stay in control** | roles and permissions down to each unit, sign-in by SMS code, audit log, backups every 6 hours |
 | 🚀 **Self-hosted** | installed with one command on your own server, updated and rolled back without losing data |
 
 ### Repositories
